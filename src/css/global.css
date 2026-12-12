@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Questrial';
-  src: url('/src/fonts/questrial.ttf') format('truetype');
+  src: url('/tools/src/fonts/questrial.ttf') format('truetype');
   font-weight: 100 900;
   font-stretch: 75% 125%;
   font-style: normal;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'Square';
-  src: url('/src/fonts/square.ttf') format('truetype');
+  src: url('/tools/src/fonts/square.ttf') format('truetype');
   font-weight: 100 900;
   font-stretch: 75% 125%;
   font-style: normal;
